@@ -71,7 +71,7 @@ Fitur: `age`, `education.num`, dan `hours.per.week`, di-scaling dengan StandardS
 
 ## 6. Contributors
 
-- NIM: (isi)
-- NIM: (isi)
-- NIM: (isi)
-- NIM: (isi)
+- NIM: 241572010024
+- NIM: 241572010008
+- NIM: 241572010001
+- NIM: 241572010005
